@@ -1,5 +1,8 @@
 ## Execution Flow
 
+1. Black Box: Event Name
+2. Red Line: Program Execution
+
 ![image](https://user-images.githubusercontent.com/44163945/209535317-db8fd016-6caa-4811-880f-6637d6e35b80.png)
 
 ## Commandline Example
